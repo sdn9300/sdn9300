@@ -2,14 +2,14 @@
 <!--              WAVE HEADER BANNER               -->
 <!-- ═══════════════════════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Soumyadeep+Nath&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Data+Scientist+%7C+Data+Analyst+%7C+Full-Stack+AI+Engineer&descAlignY=57&descAlign=50" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Soumyadeep+Nath&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=E-commerce+Data+Analyst+%7C+Data+Scientist+%7C+SQL+%E2%80%A2+Python+%E2%80%A2+Power+BI&descAlignY=57&descAlign=50" width="100%" />
 </p>
 
 <!-- ═══════════════════════════════════════════ -->
 <!--           ANIMATED TYPING TAGLINE            -->
 <!-- ═══════════════════════════════════════════ -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&height=60&pause=1000&color=00D4AA&center=true&vCenter=true&width=800&lines=Data+Scientist;Data+Analyst;AI+Enthusiast;Always+building+and+learning;Full-Stack+AI+Engineer;Translating+complex+models+into+stories+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&height=60&pause=1000&color=00D4AA&center=true&vCenter=true&width=800&lines=E-commerce+Data+Analyst;SQL+%E2%80%A2+Python+%E2%80%A2+BigQuery+%E2%80%A2+Power+BI;Sales+%26+Customer+Analytics;Aspiring+Data+Scientist;Applied+GenAI+Builder;Translating+data+into+clear+decisions" alt="Typing SVG" />
 </p>
 
 <!-- ═══════════════════════════════════════════ -->
@@ -72,9 +72,9 @@
 ## 👋 About Me
 
 <p align="center">
-  <strong>Data Scientist & AI Engineer</strong> focused on transforming data into intelligent, production-ready systems.<br/>
-  Currently pursuing an Executive PG Programme in Data Science & AI at <strong>IIT Roorkee</strong>, while building end-to-end AI applications, analytics platforms, and automation workflows using Python, SQL, Machine Learning, and Generative AI.<br/>
-  My interdisciplinary background enables me to bridge technical complexity with clear communication, translating insights into solutions that create measurable business value.
+  <strong>E-commerce Data Analyst and aspiring Data Scientist</strong> working with SQL, Python, BigQuery and Power BI.<br/>
+  I completed an <strong>Executive PG Programme in Data Science &amp; AI at IIT Roorkee in 2026</strong>. My project work focuses on sales and customer analytics, GA4 funnel analysis, RFM segmentation, purchase-intent modelling and session-based recommendations, with additional applied GenAI and ETL prototypes.<br/>
+  My background in English Literature helps me explain analytical findings clearly and document limitations honestly.
 </p>
 <p align="center">
   <em>My background in academic writing and language analysis gives me a unique edge:<br/>
@@ -86,19 +86,19 @@
 <table align="center">
   <tr>
     <td>🔭 Currently building</td>
-    <td><strong>Conductor Agent — 10-Component LangGraph Multi-Agent Orchestrator</strong></td>
+    <td><strong>E-commerce analytics portfolio and Excel mastery</strong></td>
   </tr>
   <tr>
     <td>🌱 Currently exploring</td>
-    <td><strong>AI Engineering, Multi-agent Workflows & Advanced RAG Pipelines</strong></td>
+    <td><strong>Excel for data analysis, advanced SQL and e-commerce domain analytics</strong></td>
   </tr>
   <tr>
     <td>🤝 Open to</td>
-    <td><strong>Collaborations, Freelancing & Full-Time Roles (Onsite & Remote)</strong></td>
+    <td><strong>Entry-level/junior Data Analyst, Business Analyst, Data Scientist and ML Engineer roles</strong></td>
   </tr>
   <tr>
-    <td>📍 Based in</td>
-    <td><strong>Kolkata, India <img src="https://flagcdn.com/20x15/in.png" alt="India Flag" /></strong></td>
+    <td>📍 Preferred work location</td>
+    <td><strong>Kolkata, India; remote roles welcome <img src="https://flagcdn.com/20x15/in.png" alt="India Flag" /></strong></td>
   </tr>
 </table>
 
@@ -110,39 +110,15 @@
 <!--              MY PHILOSOPHY                    -->
 <!-- ═══════════════════════════════════════════ -->
 
-## 📜 My Philosophy 
+## 📜 My Philosophy
 
-<p align="center">
-  <em>"The best way to predict the future is to invent it."</em> — <strong>Alan Kay</strong>
-</p>
+My background in literature trained me to analyse complex narratives, decode underlying patterns and explain findings clearly. In data work, I believe good analysis should be **reproducible, explainable and honest about its limits**.
 
-<br/>
-
-My background in literature trained me to analyze complex narratives, decode underlying patterns, and critique established structures. When I **transitioned into Data Science**, I recognized that **data is simply another medium for mapping human behavior**—a dense narrative requiring precise interpretation.
-
-However, **analysis alone is passive**. To maximize its value, we must move from **interpreting data to building the systems that operationalize it.** As a **Full-Stack AI Engineer**, my philosophy centers on **bridging data discovery with robust software architecture**. I don't just want to **forecast outcomes; I want to engineer the infrastructure that drives them.**
-
-<br/>
-
-### 🌌 Insight to Action
-
-> A predictive model confined to a Jupyter Notebook is an **isolated asset**. True value is realized when **algorithms are integrated into production pipelines, transforming static insights into active, scalable software solutions**.
-
-### 🏗️ Systems Thinking
-
-> Building accurate models is only part of the challenge. Real-world AI creates value when it is supported by **reliable infrastructure, robust evaluation, and scalable workflows**. I view systems thinking as the discipline that transforms data science experiments into dependable enterprise applications.
-
-### ⚙️ Pragmatic Innovation
-
-> **Innovation requires disciplined execution**. I combine the **analytical rigor of data science** with the **structural focus of full-stack engineering** to **build AI systems** that are **data-driven by design** and **production-ready by execution**.
+I therefore document data definitions, validation checks, model evaluation and caveats alongside the result, so another person can understand what the evidence does—and does not—support.
 
 <br/>
 
 ---
-
-<!-- ═══════════════════════════════════════════ -->
-<!--           TECH STACK ICON GRID               -->
-<!-- ═══════════════════════════════════════════ -->
 
 ## </> My Tech Stack ⚙️
 
@@ -265,6 +241,19 @@ However, **analysis alone is passive**. To maximize its value, we must move from
 
 ## 🚀 Featured Projects
 
+> **E-commerce analytics first:** UCI Online Retail II, GA4/BigQuery funnel analytics and CartIQ are my strongest resume projects. Their public GitHub repositories are being prepared, so they are not linked here yet rather than pointing to dead or unrelated pages.
+
+### 🩺 [CareLoop — No-Show Guard](https://github.com/sdn9300/careloop-noshow-guard) — Healthcare Analytics Capstone
+
+> *Synthetic-data appointment no-show analytics and classification prototype.*
+
+> **Stack:** Python &nbsp;•&nbsp; Pandas &nbsp;•&nbsp; SQL &nbsp;•&nbsp; scikit-learn &nbsp;•&nbsp; Plotly
+
+- Analysed **1,020 synthetic outpatient appointment records** across 8 clinics in 6 Indian cities; designed relational tables and used SQL to examine no-show patterns by clinic, month and booking lead time.
+- Compared Logistic Regression, Decision Tree and Random Forest classifiers; the selected Logistic Regression model achieved **ROC-AUC 0.8577** on a random held-out test set.
+- At a 0.35 probability threshold, held-out precision and recall were both **61.22%**. This is a synthetic-data analytical prototype, not a live clinical deployment.
+- 📂 [GitHub Repository](https://github.com/sdn9300/careloop-noshow-guard)
+
 <br/>
 
 <!-- [COMMENTED OUT PROJECT: Conductor Agent]
@@ -326,13 +315,13 @@ However, **analysis alone is passive**. To maximize its value, we must move from
 - 🧠 Deployed a **structured JSON prompt pipeline** over the **Groq API (LLaMA 3.3 70B)** using **Zod schema validation** for deterministic, parseable outputs.
 - 🛡️ Developed a **truthfulness guardrail layer** validating rewritten bullets against original resume records to block hallucinations.
 - ⚙️ Engineered **Playwright-based** headless PDF export, rate-limited API proxy (10 runs/hr per IP), and GitHub-Vercel CI/CD auto-deploy.
-- 📂 [GitHub Repository](https://github.com/sdn9300/align-resume) &nbsp;|&nbsp; 🔗 [Live App](https://align-resume-beta.vercel.app/)
+- 📂 [GitHub Repository](https://github.com/sdn9300/Align-Resume) &nbsp;|&nbsp; 🔗 [Live App](https://align-resume-beta.vercel.app/)
 
 <br/>
 
 ### 📈 [Future Fit](https://skilltrendanalysis-rf3zefgsjaa4l9f8pu2prb.streamlit.app/) — Skill Trend Intelligence Platform
 
-> *Built an end-to-end Time Series and NLP analysis platform parsing 224,600+ skill mentions.*
+> *Built an end-to-end Time Series and NLP analysis platform parsing 224,605 skill mentions.*
 > 
 > **Stack:** Python &nbsp;•&nbsp; Pandas &nbsp;•&nbsp; Plotly &nbsp;•&nbsp; Streamlit &nbsp;•&nbsp; Prophet &nbsp;•&nbsp; mlxtend (Apriori) &nbsp;•&nbsp; SciPy &nbsp;•&nbsp; Groq API (LLaMA 3.3 70B)
 
