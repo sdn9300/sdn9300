@@ -241,7 +241,46 @@ I therefore document data definitions, validation checks, model evaluation and c
 
 ## 🚀 Featured Projects
 
-> **E-commerce analytics first:** UCI Online Retail II, GA4/BigQuery funnel analytics and CartIQ are my strongest resume projects. Their public GitHub repositories are being prepared, so they are not linked here yet rather than pointing to dead or unrelated pages.
+> **E-commerce analytics first:** UCI Online Retail II, GA4/BigQuery funnel analytics and CartIQ are my strongest resume projects, followed by CareLoop, Future Fit and Gleaner.
+
+### 🛒 [Online Retail II — Sales, Product and Customer Analytics (UCI)](https://github.com/sdn9300/online-retail-ii-data-cleaning) — E-commerce Analytics
+
+> *End-to-end Python analytics case study auditing, cleaning, validating and analysing 1.07 million UK e-commerce transactions.*
+
+> **Stack:** Python &nbsp;•&nbsp; Pandas &nbsp;•&nbsp; NumPy &nbsp;•&nbsp; Jupyter Notebook &nbsp;•&nbsp; pytest
+
+- Cleaned and validated **1,067,371 raw transaction rows**, retaining **1,033,036 records** after two-stage deduplication within and across worksheets.
+- Built a modular, repeatable pipeline for transaction classification, data-quality audits, sales and product analysis, geographic performance, customer analysis and **RFM segmentation**.
+- Produced an executive PDF report from validated outputs, with **10 automated tests passing** and documented dataset limitations.
+- 📂 [GitHub Repository](https://github.com/sdn9300/online-retail-ii-data-cleaning)
+
+<br/>
+
+### 📊 [GA4 E-commerce Analytics — BigQuery SQL & Power BI Dashboard](https://github.com/sdn9300/ecommerce-ga4-bigquery-analytics) — Funnel & Product Analytics
+
+> *Session-level e-commerce funnel and product analytics from GA4 event data, presented in Power BI.*
+
+> **Stack:** Google BigQuery &nbsp;•&nbsp; SQL &nbsp;•&nbsp; Python &nbsp;•&nbsp; Power BI &nbsp;•&nbsp; GA4 Event Data
+
+- Audited a flattened seven-day GA4 extract of **159,022 item-level rows**, documenting raw-row, event, item-interaction and user-session grains.
+- Built a chronological BigQuery SQL session funnel — `view_item → add_to_cart → begin_checkout → purchase` — with product-interaction analysis and purchase-value reconciliation.
+- Presented findings in a **four-page Power BI dashboard**, with limitations stated clearly: the extract does not support full-site conversion claims.
+- 📂 [GitHub Repository](https://github.com/sdn9300/ecommerce-ga4-bigquery-analytics)
+
+<br/>
+
+### 🧺 CartIQ — E-commerce Conversion Intelligence & Session-based Personalization — Machine Learning Prototype
+
+> *Session-level purchase-intent prediction and next-item recommendations for e-commerce browsing data.*
+
+> **Stack:** Python &nbsp;•&nbsp; Polars &nbsp;•&nbsp; DuckDB &nbsp;•&nbsp; LightGBM &nbsp;•&nbsp; SHAP &nbsp;•&nbsp; FastAPI &nbsp;•&nbsp; Streamlit &nbsp;•&nbsp; MLflow
+
+- Built session-level feature pipelines from **36.1M browsing events**, **4.9M sessions** and **819K search queries**.
+- Implemented LightGBM purchase-intent prediction and hybrid next-item recommendations, with FastAPI inference, a Streamlit interface, MLflow tracking and PSI-based drift checks.
+- Offline hash-split results: **ROC-AUC 0.7045** and **MRR@20 0.1653**. Implemented prototype, not a verified production deployment.
+- 📂 Repository being prepared — no public GitHub link yet.
+
+<br/>
 
 ### 🩺 [CareLoop — No-Show Guard](https://github.com/sdn9300/careloop-noshow-guard) — Healthcare Analytics Capstone
 
