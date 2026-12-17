@@ -269,7 +269,7 @@ I therefore document data definitions, validation checks, model evaluation and c
 
 <br/>
 
-### 🧺 CartIQ — E-commerce Conversion Intelligence & Session-based Personalization — Machine Learning Prototype
+### 🧺 [CartIQ — E-commerce Conversion Intelligence & Session-based Personalization](https://github.com/sdn9300/cartiq-ecommerce-ml) — Machine Learning Prototype
 
 > *Session-level purchase-intent prediction and next-item recommendations for e-commerce browsing data.*
 
@@ -278,7 +278,7 @@ I therefore document data definitions, validation checks, model evaluation and c
 - Built session-level feature pipelines from **36.1M browsing events**, **4.9M sessions** and **819K search queries**.
 - Implemented LightGBM purchase-intent prediction and hybrid next-item recommendations, with FastAPI inference, a Streamlit interface, MLflow tracking and PSI-based drift checks.
 - Offline hash-split results: **ROC-AUC 0.7045** and **MRR@20 0.1653**. Implemented prototype, not a verified production deployment.
-- 📂 Repository being prepared — no public GitHub link yet.
+- 📂 [GitHub Repository](https://github.com/sdn9300/cartiq-ecommerce-ml)
 
 <br/>
 
