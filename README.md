@@ -450,3 +450,6 @@ I therefore document data definitions, validation checks, model evaluation and c
 <!--              WAVE FOOTER BANNER              -->
 <!-- ═══════════════════════════════════════════ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+
+
+🎬 CARTONOMIQ — E-commerce Intelligence: https://sdn9300.github.io/cartonomiq/ (Instagram/YouTube/Facebook @cartonomiq)
